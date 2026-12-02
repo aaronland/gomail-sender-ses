@@ -11,7 +11,7 @@ import (
 	"net/url"
 
 	"github.com/aaronland/go-aws/v3/auth"
-	"github.com/aaronland/gomail-sender"
+	"github.com/aaronland/gomail-sender/v2"
 	"github.com/aaronland/gomail/v2"
 	"github.com/aws/aws-sdk-go-v2/aws"
 	aws_ses "github.com/aws/aws-sdk-go-v2/service/sesv2"
@@ -24,12 +24,7 @@ type SESSender struct {
 }
 
 func init() {
-	ctx := context.Background()
-	err := sender.RegisterSender(ctx, "ses", NewSESSender)
-
-	if err != nil {
-		panic(err)
-	}
+	sender.MustRegisterSender(context.Background(), "ses", NewSESSender)
 }
 
 func NewSESSender(ctx context.Context, uri string) (gomail.Sender, error) {

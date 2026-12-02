@@ -7,7 +7,7 @@ import (
 
 	_ "github.com/aaronland/gomail-sender-ses/v2"
 
-	"github.com/aaronland/gomail-sender"
+	"github.com/aaronland/gomail-sender/v2"
 	"github.com/aaronland/gomail/v2"
 )
 
