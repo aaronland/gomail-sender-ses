@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/aaronland/gomail-sender"
+	"github.com/aaronland/gomail-sender/v2"
 	"github.com/aaronland/gomail/v2"
 )
 
